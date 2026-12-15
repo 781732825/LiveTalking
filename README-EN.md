@@ -19,7 +19,9 @@ A real-time interactive streaming digital human engine enabling synchronized aud
 
 **Demos**: [wav2lip](https://youtu.be/-ss0H8qLr7E) | [ernerf](https://www.bilibili.com/video/BV1G1421z73r/) | [musetalk](https://youtu.be/vzUMruoZlxc/)
 
-Domestic Mirror: [Gitee](https://gitee.com/lipku/LiveTalking) | [GitCode](https://gitcode.com/lipku/LiveTalking)
+Domestic Mirror: [Gitee](https://gitee.com/lipku/LiveTalking) | [GitCode](https://gitcode.com/lipku/LiveTalking)  
+
+Application-side projects: [Digital Human Live Streaming](https://github.com/lipku/LiveStream) | [Digital Human Voice Interaction](https://github.com/lipku/LiveChat)  
 
 ## ❤️Sponsor
 
@@ -29,13 +31,18 @@ Domestic Mirror: [Gitee](https://gitee.com/lipku/LiveTalking) | [GitCode](https:
 <summary>Click to collapse</summary>
 <table>
 <tr>
-<td width="180"><a href="https://www.packyapi.ai/register?aff=4gqz"><img src="assets/partner/packycode.png" alt="PackyCode" width="150"></a></td>
-<td>Access leading AI models through PackyCode with one API endpoint and one API key. Enjoy fast, reliable access with automatic failover and dedicated high-speed routes for Codex and Claude Code.
-Get started with $1 in free credits, a discount on your first top-up, and savings of up to 80% on eligible routes. Sign up through the <a href="https://www.packyapi.ai/register?aff=4gqz">link</a></td>
+<td width="180"><a href="https://modelgo.ai/?utm_source=livetalking&utm_medium=sponsorship&utm_content=readme&campaign_id=livetalking&ad_group_id=readme"><img src="assets/partner/modelgo.svg" alt="ModelGo" width="150"></a></td>
+<td>ModelGo is an all-in-one AI model platform for developers, teams, and enterprises. It provides access to popular models such as Claude, GPT, Gemini, and DeepSeek, as well as the latest multimodal models for images, audio, and video.
+Compatible with OpenAI and Anthropic protocols, ModelGo offers 99.99% service availability and 24/7 technical support. Every API call’s cost is transparent, with visual dashboards and tools to manage budgets and spending limits.
+Sign up to get 40% off DeepSeek V4.1 Flash, plus up to $25 in bonus credits on your first top-up. Sign up <a href="https://modelgo.ai/?utm_source=livetalking&utm_medium=sponsorship&utm_content=readme&campaign_id=livetalking&ad_group_id=readme">here</a> </td>
 </tr>
 <tr>
-<td width="180"><a href="https://go.apimart.ai/tw-livetalking"><img src="assets/partner/apimart.png" alt="APIMart" width="150"></a></td>
-<td>APIMart is a low-cost API platform for AI image & video generation — GPT-Image-2 from $0.006/image, 160+ images per dollar. One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts, switch models without changing code. Pay-as-you-go with no monthly fee. Sign up <a href="https://go.apimart.ai/tw-livetalking">here</a> to get started.</td>
+<td width="180"><a href="https://www.deepsiderapi.com/?utm_source=LiveTalking"><img src="assets/partner/deepsider.png" alt="DeepSider" width="150"></a></td>
+<td>DeepSider API｜One-stop access to leading LLM APIs, including GPT, Claude, Gemini, and DeepSeek, plus the full Seedance lineup and video models like MiniMax-H3—powering image and video creation. Sourced through official provider channels, with no account pools or reverse engineering. Pay as little as 29% of official pricing, with real-time usage tracking and fast responses. Sign up <a href="https://www.deepsiderapi.com/?utm_source=LiveTalking">here</a> </td>
+</tr>
+<tr>
+<td width="180"><a href="https://www.infistar.cc/register?aff=Y3CSZYCQ&ref_source=link"><img src="assets/partner/Infistar-en.png" alt="Infistar" width="150"></a></td>
+<td>Infistar provides unified access to 200+ official native models including Claude, GPT, Gemini, Grok, DeepSeek and more. Up to 99% off official pricing, with 1,000+ auto-failover routes. 100% genuine and verifiable. Sign up <a href="https://www.infistar.cc/register?aff=Y3CSZYCQ&ref_source=link">here</a> for ¥5 free</td>
 </tr>
 </table>
 
@@ -62,7 +69,7 @@ LiveTalking leverages real-time streaming digital human technology to drive virt
 
 | Scenario | Description |
 |----------|-------------|
-| **Virtual Streamer / Live Commerce [LiveStream](https://github.com/lipku/livestream)** | 24/7 unmanned live streaming with LLM-generated sales scripts and action choreography for natural performance |
+| **Virtual Streamer / Live Commerce** | 24/7 unmanned live streaming with LLM-generated sales scripts and action choreography for natural performance |
 | **AI Digital Human Customer Service** | Integrate enterprise knowledge bases for real-time voice Q&A with interruption support |
 | **Online Education / Training** | Digital teacher分身 for course recording, or API-driven digital instructor for real-time lectures |
 | **Intelligent Voice Assistant** | Pair with smart speakers or apps, calling the `/human` API to drive digital human voice interactions |
@@ -119,16 +126,16 @@ python app.py --transport webrtc --model wav2lip --avatar_id wav2lip256_avatar1
 
 | Method | Description |
 |--------|-------------|
-| Browser | Open `http://serverip:8010/index.html`, click "Start Connection" to play the digital human video, then enter text and submit |
+| Browser | Open `http://serverip:8010`, click "Start Connection" to play the digital human video, then enter text and submit |
 | API | See [API Docs](docs/api.md) for HTTP-based integration |
-| Desktop App | Download: <https://pan.quark.cn/s/d7192d8ac19b> |
+| Desktop App | Download: <https://github.com/lipku/LiveChat/releases> |
 
 ### 2.4 Web Pages
 
 | Page | URL | Description |
 |------|-----|-------------|
 | Home | `/index.html` | WebRTC connection + text/audio driver + recording control |
-| Avatar Creator | `/avatar.html` | Upload video to auto-generate digital human avatars |
+| Avatar Creator | `/avatars.html` | Upload video to generate digital human avatars |
 | Admin Console | `/admin.html` | Real-time session monitoring & global configuration |
 
 <img src="./assets/index.jpg" align="middle"/>
@@ -136,7 +143,7 @@ python app.py --transport webrtc --model wav2lip --avatar_id wav2lip256_avatar1
 ### 2.5 Quick Experience
 
 1. Create an instance with a cloud image to run instantly: [UCloud Image](https://www.compshare.cn/images/4458094e-a43d-45fe-9b57-de79253befe4?referral_code=3XW3852OBmnD089hMMrtuU&ytag=GPU_GitHub_livetalking)  
-2. Windows Integrated Package <https://pan.quark.cn/s/a040bf5cb065>
+2. Windows Integrated Package <https://pan.quark.cn/s/09c11d046051>
 3. Commercial Version Demo URL <https://www.livetalking.top>
 
 ### 2.6 Documentation
@@ -251,11 +258,10 @@ If this repository helps your research or project, please cite our work.
 
 | Community | Link |
 |-----------|------|
-| Knowledge Planet | <https://t.zsxq.com/7NMyO> |
-| WeChat | wxwubug  |
+| X | <https://x.com/livetalking_ai> |
 | Telegram | <https://t.me/livetalking> |
-| Discord | <https://discord.gg/n5jSPCT3Uf> |
-| Email | lipku@foxmail.com |
-| WeChat Official | 数字人技术 |
+| WeChat | wxwubug  |
+| Bilibili | <https://space.bilibili.com/349778507> |
+| Youtube | <https://www.youtube.com/@lipku> |
 
 <img src="./assets/qrcode-wechat.jpg" align="middle" />
